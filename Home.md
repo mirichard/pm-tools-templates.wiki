@@ -112,4 +112,3 @@ What's New: See [[Recent Updates]] for latest additions and improvements
 ***💡 Pro Tip: Bookmark this wiki home page and the [[Quick Reference Guide]] for easy access to all resources.
 🌟 New to project management? Start with the [[New PM Learning Path]] for a guided introduction to templates and methodologies.
 ⚡ Need something specific? Try the [[Template Search Tool]] or browse by [[Industry]] or [[Methodology]].
-***Wiki Version 1.0 | Last Updated: June 2025 | [Repository Home](https://github.com/mirichard/pm-tools-templates)
